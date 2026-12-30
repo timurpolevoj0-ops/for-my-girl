@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#0a0710" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="mobile-web-app-capable" content="yes" />
+<title>Для тебя</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9D%A4%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+<canvas id="heart"></canvas>
+
+<main id="app">
+  <section id="intro" class="screen">
+    <div class="card">
+      <div class="badge">10 вопросов обо мне</div>
+      <h1 class="title">Проверим,<br /><span>как ты меня знаешь?</span></h1>
+      <p class="sub">Отвечай «Да» или «Нет». В конце — сюрприз</p>
+      <button id="startBtn" class="btn">Начать</button>
+      <p class="hint">Любимая, не подглядывай</p>
+    </div>
+  </section>
+
+  <section id="quiz" class="screen hidden">
+    <div class="card">
+      <div class="top">
+        <div class="progress"><i id="progressFill"></i></div>
+        <div class="counter"><span id="qNum">1</span> / 10</div>
+      </div>
+      <h2 id="question" class="question">Вопрос</h2>
+      <div class="answers">
+        <button class="ans true" data-val="true">Да</button>
+        <button class="ans false" data-val="false">Нет</button>
+      </div>
+      <div id="feedback" class="feedback"></div>
+    </div>
+  </section>
+
+  <section id="final" class="screen hidden">
+    <div class="card final">
+      <div class="result-label">Твой результат</div>
+      <div class="score"><b id="scoreNum">0</b><span>/ 10</span></div>
+      <p id="verdict" class="verdict">—</p>
+      <div class="letters" aria-hidden="true">
+        <span>&lt;3</span><span>{ }</span><span>=&gt;</span><span>();</span><span>&lt;/&gt;</span>
+      </div>
+      <p class="love">Ты — мой самый любимый код. <br /><span>Без багов. Навсегда.</span></p>
+      <button id="againBtn" class="btn ghost">Пройти ещё раз</button>
+    </div>
+  </section>
+</main>
+
+<div id="hearts" class="hearts" aria-hidden="true"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
